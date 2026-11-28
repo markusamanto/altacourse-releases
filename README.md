@@ -1,16 +1,23 @@
-# Altacourses Beta5.3.2
+# Altacourses Beta5.3.3
 
-Beta5.3.2 updates the component and three modules: Compact Courses, Course Details and Related Courses. Update the component first, then those modules. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Other packages retain their current versions; business schema remains2.0.28. First legacy installations still require the migration procedure below.
+Beta5.3.3 updates the component only; Compact Courses, Course Details and Related Courses remain at Beta5.3.2. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Other packages retain their versions; business schema remains2.0.28. First legacy installations still require the migration procedure below.
 
 | Package | Current download |
 |---|---|
-| Component | [com_altacourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.2.zip) |
+| Component | [com_altacourses 2.0.0-beta5.3.3](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.3.zip) |
 | Compact courses | [mod_altacourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0-beta5.3.2.zip) |
 | Related courses | [mod_altarelatedcourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0-beta5.3.2.zip) |
 | Course details | [mod_altacoursedetails 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0-beta5.3.2.zip) |
 | Scheduled tasks (unchanged) | [plg_task_altacoursesmonthly 2.0.1-beta1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/plg_task_altacoursesmonthly-2.0.1-beta1.zip) |
 | Editable letter | [mod_altacoursesletter 2.0.0-beta5.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursesletter-2.0.0-beta5.1.zip) |
 | Public evaluations | [mod_altaevaluations 2.0.0-beta5.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altaevaluations-2.0.0-beta5.1.zip) |
+
+## Beta5.3.3 — public forms
+
+- New component Options → Public forms → Show price on signup form defaults No, hiding the summary price and its variable-mode inclusion description. Set Yes to display them; booking calculations and terms acceptance remain unchanged.
+- Signup and enquiry both honor Multiple course types for showing the course type in their summary.
+- Both forms display a localized required-fields note before the first field, with class altacourses-required-fields-note for user.css, and omit Back to course.
+- Includes the latest owner-edited component English wording. Native update58 and focused form309 checks pass. Only the component needs updating.
 
 ## Beta5.3.2 — currency label
 
