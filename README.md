@@ -1,16 +1,24 @@
-# Altacourses Beta5.3.3
+# Altacourses Beta5.3.4
 
-Beta5.3.3 updates the component only; Compact Courses, Course Details and Related Courses remain at Beta5.3.2. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Other packages retain their versions; business schema remains2.0.28. First legacy installations still require the migration procedure below.
+Beta5.3.4 updates the component only; Compact Courses, Course Details and Related Courses remain at Beta5.3.2. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Other packages retain their versions; business schema remains2.0.28. First legacy installations still require the migration procedure below.
 
 | Package | Current download |
 |---|---|
-| Component | [com_altacourses 2.0.0-beta5.3.3](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.3.zip) |
+| Component | [com_altacourses 2.0.0-beta5.3.4](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.4.zip) |
 | Compact courses | [mod_altacourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0-beta5.3.2.zip) |
 | Related courses | [mod_altarelatedcourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0-beta5.3.2.zip) |
 | Course details | [mod_altacoursedetails 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0-beta5.3.2.zip) |
 | Scheduled tasks (unchanged) | [plg_task_altacoursesmonthly 2.0.1-beta1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/plg_task_altacoursesmonthly-2.0.1-beta1.zip) |
 | Editable letter | [mod_altacoursesletter 2.0.0-beta5.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursesletter-2.0.0-beta5.1.zip) |
 | Public evaluations | [mod_altaevaluations 2.0.0-beta5.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altaevaluations-2.0.0-beta5.1.zip) |
+
+## Beta5.3.4 — frontend action buttons
+
+- Course Edit / Ändra and Contacts View / Visa links are primary buttons for both roles.
+- Administrator Suppliers uses a primary Edit / Ändra button for existing profiles.
+- Remove redundant Back to course area links from the requested admin lists.
+- Resolve raw JEDIT labels through a component-owned English/Swedish Edit string, preserving destinations and permissions.
+- Native component update58 and focused role/navigation85 checks pass. Component update only; modules and schema unchanged.
 
 ## Beta5.3.3 — public forms
 
