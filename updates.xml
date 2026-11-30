@@ -2,18 +2,18 @@
 <updates>
     <update>
         <name>Altacourses</name>
-        <description>Frontend action buttons, translated Edit labels and navigation cleanup; Beta5.3.4 release.</description>
+        <description>Configurable newsletter site name with frozen consent wording; Beta5.3.5 release.</description>
         <element>com_altacourses</element>
         <type>component</type>
-        <version>2.0.0-beta5.3.4</version>
+        <version>2.0.0-beta5.3.5</version>
         <client>administrator</client>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.4.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.5.zip</downloadurl>
         </downloads>
         <infourl title="Altacourses downloads">https://github.com/markusamanto/altacourse-releases</infourl>
         <targetplatform name="joomla" version="6\.2(?:\.|$)" />
         <php_minimum>8.4.0</php_minimum>
-        <sha256>94936fc7e5c92bba2502c9e0b4f3bdad0c48265d6ae63cfd91805d2acb820fcf</sha256>
+        <sha256>035daaf43e758bff24683fdc89454874d59b5bd680db487faad2160183e47e67</sha256>
         <tags>
             <tag>beta</tag>
         </tags>
