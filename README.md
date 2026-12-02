@@ -1,6 +1,12 @@
-# Altacourses Beta6
+# Altacourses Beta6.1
 
-Beta6 updates the component, Compact Courses and Related Courses. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta; component first, then the two modules. Back up files/database and do not uninstall. Business schema remains2.0.28. First legacy installations require the guarded offline procedure below and the replacement modules listed here. Joomla6.2+ / PHP8.4+ are required.
+Beta6.1 updates the component only. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Modules/plugin retain their versions; business schema remains2.0.28. Joomla6.2+ / PHP8.4+ remain required.
+
+## Beta6.1 — public listing without pagination
+
+The public component listing now shows up to500 matching course occasions on one page, keeping the existing date order, menu scope and search filters. Pagination links and page counter are removed. Stale paging URLs show the first matching courses and cannot bypass the500 cap. Admin/supplier20-row pagination and module limits remain unchanged. No settings/schema/language changes.
+
+Native upgrade58, public/filter/cap117 (including501 matching courses), compact-module110, menu-scope72, help-position49 and local-mirror native discovery/checksum7 checks passed. Clear Joomla's page cache after updating and check the existing Dates and Prices page. Only the component needs updating.
 
 ## Beta6 — reviewed legacy adoption and regional compact listings
 
@@ -16,7 +22,7 @@ Beta6 updates the component, Compact Courses and Related Courses. Existing rebui
 
 | Package | Current download |
 |---|---|
-| Component | [com_altacourses 2.0.0-beta6](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta6.zip) |
+| Component | [com_altacourses 2.0.0-beta6.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta6.1.zip) |
 | Compact courses | [mod_altacourses 2.0.0-beta6](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0-beta6.zip) |
 | Related courses | [mod_altarelatedcourses 2.0.0-beta6](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0-beta6.zip) |
 | Course details | [mod_altacoursedetails 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0-beta5.3.2.zip) |
