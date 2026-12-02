@@ -1,12 +1,24 @@
-# Altacourses Beta5.3.5
+# Altacourses Beta6
 
-Beta5.3.5 updates the component only; Compact Courses, Course Details and Related Courses remain at Beta5.3.2. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Other packages retain their versions; business schema remains2.0.28. First legacy installations still require the migration procedure below.
+Beta6 updates the component, Compact Courses and Related Courses. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta; component first, then the two modules. Back up files/database and do not uninstall. Business schema remains2.0.28. First legacy installations require the guarded offline procedure below and the replacement modules listed here. Joomla6.2+ / PHP8.4+ are required.
+
+## Beta6 — reviewed legacy adoption and regional compact listings
+
+- Supports the reviewed uglkurser.se legacy inventory alongside the existing ugl.biz variant. Populated historical billing is retained without inventing request links; manager/rebooking originals remain archives. Retired log/reminders tables are ignored and left untouched. Unknown inventories and unreviewed billing links still fail preflight.
+- Preserves the homepage article and hands over its compact list, retaining the existing regional teaser. Full-listing and information-page menus become native component routes. Original module IDs, positions and assignments are retained; front-page review links retain the full review article.
+- Compact Courses now offers Region, default All regions. Its rows, count and listing button use the same region and course-type selection.
+- Related Courses includes the owner's updated Swedish Information wording.
+- Local native upgrade/repeat, region-filter HTTP integration, copied-data reconciliation, interrupted-stage recovery, module handover and role/guest checks passed. No hosted site was changed or real email/API call made.
+
+**uglkurser.se installation:** the owner takes a complete backup and installs live directly; no hosted staging site is required. Keep offline, stop the four external cron jobs, upgrade through Joomla's supported path to6.2+ and PHP8.4+, take a second backup, manually install the component first, then the five replacement module ZIPs below. Do not uninstall. Delivery/API modes stay off until previews and controlled-recipient checks pass. Review every supplier/admin4SEF preferred duplicate, information-page destination and Dates and Prices merge, plus custom template/module assignments and the component's enabled update site. A fresh export near cutover should confirm live corrections and later activity.
+
+[Complete Beta6 installation,4SEF and recovery checklist (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/beta6-installation.md). Restore a matching complete files/database backup for rollback; archives alone are not a site backup. After new bookings begin, reconcile them before restoring an older backup.
 
 | Package | Current download |
 |---|---|
-| Component | [com_altacourses 2.0.0-beta5.3.5](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.5.zip) |
-| Compact courses | [mod_altacourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0-beta5.3.2.zip) |
-| Related courses | [mod_altarelatedcourses 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0-beta5.3.2.zip) |
+| Component | [com_altacourses 2.0.0-beta6](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta6.zip) |
+| Compact courses | [mod_altacourses 2.0.0-beta6](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0-beta6.zip) |
+| Related courses | [mod_altarelatedcourses 2.0.0-beta6](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0-beta6.zip) |
 | Course details | [mod_altacoursedetails 2.0.0-beta5.3.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0-beta5.3.2.zip) |
 | Scheduled tasks (unchanged) | [plg_task_altacoursesmonthly 2.0.1-beta1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/plg_task_altacoursesmonthly-2.0.1-beta1.zip) |
 | Editable letter | [mod_altacoursesletter 2.0.0-beta5.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursesletter-2.0.0-beta5.1.zip) |
@@ -61,12 +73,12 @@ Native component upgrade58 and public HTTP50 checks pass, including placement, m
 
 ## Beta5 changes and legacy installation
 
-- Guarded offline adoption of the inspected ugl.biz legacy schema, retaining original IDs/history and source tables, with a recovery journal and backend report. Unknown inventories and nonempty legacy managers/rebooked/keyaccount histories requiring further mapping are refused.
+- Guarded offline adoption of the inspected ugl.biz legacy schema, retaining original IDs/history and source tables, with a recovery journal and backend report. Beta5 originally refused nonempty managers/rebooked/keyaccount histories; Beta6 adds the explicitly reviewed retained-history support described above.
 - Converted working/public menus preserve frontend IDs/aliases/access and help-module assignments. Compatible related/detail/letter/evaluation module instances are handed over when replacements are installed. Old full-listing/page-layout/quick-statistics instances are deliberately held for component-based replacements and review.
 - Ambiguous shared legacy evaluation credentials fail closed; unambiguous old credentials and public signup/enquiry GET entry routes retain compatibility.
 - Remove New course from Manage Courses; translated native-calendar hints ÅÅÅÅ-MM-DD / YYYY-MM-DD; latest committed Swedish wording included.
 
-**First legacy installation on ugl.biz:** do not upload this to Joomla5/PHP8.2. Keep the site offline; stop old external cron and disable legacy Finder plugins. Take a complete files/database backup, check the site's other extensions/template, switch to PHP8.4 and use Joomla's supported upgrade path to at least6.2. Keep the old module records/publication settings intact for migration; do not uninstall. Do not open old frontend working pages during the transition.
+**Historical Beta5 ugl.biz cutover (for current uglkurser.se installation use the Beta6 guide above):** do not upload this to Joomla5/PHP8.2. Keep the site offline; stop old external cron and disable legacy Finder plugins. Take a complete files/database backup, check the site's other extensions/template, switch to PHP8.4 and use Joomla's supported upgrade path to at least6.2. Keep the old module records/publication settings intact for migration; do not uninstall. Do not open old frontend working pages during the transition.
 
 Take an additional upgraded-platform backup before replacing the component. Manually install the component Beta5 ZIP, inspect Components → Altacourses for the migration report, then install the four Beta5 module ZIPs. Review unmapped menus, public listing/information menu conversions, old full-listing and information-page module replacements, supplier access, original records, letter/image/links and the actual custom template before reopening. The inspected copy has menu220 (`mailtemplates_types`) and424 (`admin_courses`) needing manual review. The old full listing is not a drop-in compact-listing instance.
 

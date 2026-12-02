@@ -2,18 +2,18 @@
 <updates>
     <update>
         <name>Altacourses</name>
-        <description>Configurable newsletter site name with frozen consent wording; Beta5.3.5 release.</description>
+        <description>Reviewed legacy migration with populated billing history and protected compact/homepage handover; Beta6 release.</description>
         <element>com_altacourses</element>
         <type>component</type>
-        <version>2.0.0-beta5.3.5</version>
+        <version>2.0.0-beta6</version>
         <client>administrator</client>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta5.3.5.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0-beta6.zip</downloadurl>
         </downloads>
         <infourl title="Altacourses downloads">https://github.com/markusamanto/altacourse-releases</infourl>
         <targetplatform name="joomla" version="6\.2(?:\.|$)" />
         <php_minimum>8.4.0</php_minimum>
-        <sha256>035daaf43e758bff24683fdc89454874d59b5bd680db487faad2160183e47e67</sha256>
+        <sha256>7f8836eaf870b4eebe92f1d1de8fc030c3c5143f0f7e4c2fb59dc6e15cd094c5</sha256>
         <tags>
             <tag>beta</tag>
         </tags>
