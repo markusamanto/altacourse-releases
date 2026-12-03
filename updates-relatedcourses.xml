@@ -2,20 +2,20 @@
 <updates>
     <update>
         <name>Altacourses related courses</name>
-        <description>Related course listing with updated Swedish Information label; Beta6 release.</description>
+        <description>Stable article-related course listings for facilitators and locations; 2.0.0 release.</description>
         <element>mod_altarelatedcourses</element>
         <type>module</type>
-        <version>2.0.0-beta6</version>
+        <version>2.0.0</version>
         <client>site</client>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0-beta6.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip</downloadurl>
         </downloads>
         <infourl title="Altacourses downloads">https://github.com/markusamanto/altacourse-releases</infourl>
         <targetplatform name="joomla" version="6\.2(?:\.|$)" />
         <php_minimum>8.4.0</php_minimum>
-        <sha256>7f1e204ef9db6b13d7853d7cf9535de8a4e0b54434d3b704a6e9bf3f183371fd</sha256>
+        <sha256>221b2f99ad281682ea2c7500e4db49de236dc66ec23ac5be1ca54a8a64b6532f</sha256>
         <tags>
-            <tag>beta</tag>
+            <tag>stable</tag>
         </tags>
     </update>
 </updates>

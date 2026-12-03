@@ -2,20 +2,20 @@
 <updates>
     <update>
         <name>Altacourses compact courses</name>
-        <description>Compact course region filter and legacy instance handover; Beta6 release.</description>
+        <description>Stable compact course listing with course type and region filtering; 2.0.0 release.</description>
         <element>mod_altacourses</element>
         <type>module</type>
-        <version>2.0.0-beta6</version>
+        <version>2.0.0</version>
         <client>site</client>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0-beta6.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0.zip</downloadurl>
         </downloads>
         <infourl title="Altacourses downloads">https://github.com/markusamanto/altacourse-releases</infourl>
         <targetplatform name="joomla" version="6\.2(?:\.|$)" />
         <php_minimum>8.4.0</php_minimum>
-        <sha256>4cb5406973d0c4ea85bbc7d33240bb6fbf3cebbcf02b26e332559841ec5e99e8</sha256>
+        <sha256>aee82415eb88952cef53e49de15ffea7e1bc42be8b11b1a2243dc92c650c851e</sha256>
         <tags>
-            <tag>beta</tag>
+            <tag>stable</tag>
         </tags>
     </update>
 </updates>

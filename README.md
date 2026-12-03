@@ -1,6 +1,32 @@
-# Altacourses Beta6.1
+# AltaCourses 2.0.0 stable
 
-Beta6.1 updates the component only. Existing rebuilt sites can use Joomla Live Update with minimum stability Beta. Back up files/database and do not uninstall. Modules/plugin retain their versions; business schema remains2.0.28. Joomla6.2+ / PHP8.4+ remain required.
+The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
+
+## 2.0.0 changes
+
+- Save/Cancel course edits returns to the originating filters, supplier selection, page and menu context, including when another tab changes its list.
+- Supplier listing removes the account column and adds accessible Published indicators. Admin profile editing adds a Yes/No publication selector, default Yes for new profiles. Existing unpublished/NULL states are preserved; supplier self-service cannot change publication.
+- The Manage Courses supplier filter shows only state1 profiles. Other supplier lookup callers retain their existing scope.
+- Legacy key-account billing removes its dashboard backlink. Unacknowledged contacts excludes both sides of rebooking and retains only original signups/enquiries.
+- Single-course-type mode hides the statistics type selector and assumes All for every section.
+- Separate location/facilitator photo-folder settings narrow image lists, include subfolders and preserve existing out-of-folder selections. Blank retains current behavior.
+- Includes owner wording edits, stable metadata and the existing public500-course listing behavior. Sending safeguards and documented legacy migration protections remain.
+
+[Release notes, validation and setup (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/stable-2.0.0.md).
+
+| Package | Current stable download |
+| --- | --- |
+| Component | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0.zip) |
+| Compact Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0.zip) |
+| Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
+| Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
+| Editable Letter | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursesletter-2.0.0.zip) |
+| Evaluations | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altaevaluations-2.0.0.zip) |
+| Scheduled Tasks | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/plg_task_altacoursesmonthly-2.0.1.zip) |
+
+The task plugin uses2.0.1 stable because its prior version was2.0.1-beta1. Its numbering is independent of the component. Native upgrade/repeat/fresh installation, all eight refinements and focused regressions passed locally. Native stable discovery was checked against exact local feed mirrors; public HTTPS verification is recorded after publication. No hosted site was changed and no real email/API delivery was performed.
+
+Fresh installations can use these packages. First adoption over an old component remains a guarded offline migration following the [Beta6 checklist](https://github.com/markusamanto/altacourse/blob/language-edits/docs/beta6-installation.md); normal updates on rebuilt sites use Live Update. Existing historical packages remain immutable below.
 
 ## Beta6.1 — public listing without pagination
 
