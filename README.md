@@ -24,7 +24,7 @@ The first stable component/module release follows successful live deployment rep
 | Evaluations | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altaevaluations-2.0.0.zip) |
 | Scheduled Tasks | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/plg_task_altacoursesmonthly-2.0.1.zip) |
 
-The task plugin uses2.0.1 stable because its prior version was2.0.1-beta1. Its numbering is independent of the component. Native upgrade/repeat/fresh installation, all eight refinements and focused regressions passed locally. Native stable discovery was checked against exact local feed mirrors; public HTTPS verification is recorded after publication. No hosted site was changed and no real email/API delivery was performed.
+The task plugin uses2.0.1 stable because its prior version was2.0.1-beta1. Its numbering is independent of the component. Native upgrade/repeat/fresh installation, all eight refinements and focused regressions passed locally. Native stable discovery was checked against exact local feed mirrors; all seven public HTTPS feeds, ZIPs and checksum files matched the tested bytes after publication. No hosted site was changed and no real email/API delivery was performed.
 
 Fresh installations can use these packages. First adoption over an old component remains a guarded offline migration following the [Beta6 checklist](https://github.com/markusamanto/altacourse/blob/language-edits/docs/beta6-installation.md); normal updates on rebuilt sites use Live Update. Existing historical packages remain immutable below.
 
