@@ -2,6 +2,12 @@
 
 The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
 
+## Compact Courses 2.0.1
+
+Read more/Läs mer now always opens the selected course's component information page, including id/coid. The location name keeps its location-article link. Joomla routing applies the site's information-page menu/SEF setup; no domain is hardcoded. Counts, prices, filters, settings and the bottom listing button are unchanged.
+
+**Existing2.0.0 sites: update mod_altacourses only**, via Live Update (Stable) or its ZIP below. No component/plugin update is needed. Native upgrade58, compact HTTP/filter/link113 and local-mirror stable discovery/checksum9 checks passed. [Details (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/compact-2.0.1.md).
+
 ## 2.0.0 changes
 
 - Save/Cancel course edits returns to the originating filters, supplier selection, page and menu context, including when another tab changes its list.
@@ -17,7 +23,7 @@ The first stable component/module release follows successful live deployment rep
 | Package | Current stable download |
 | --- | --- |
 | Component | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0.zip) |
-| Compact Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.0.zip) |
+| Compact Courses | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.1.zip) |
 | Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
 | Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
 | Editable Letter | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursesletter-2.0.0.zip) |
