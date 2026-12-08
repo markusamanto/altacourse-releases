@@ -2,6 +2,12 @@
 
 The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
 
+## Component 2.0.1 — confirmation pages
+
+Signup and enquiry thank-you pages can now use Joomla modules in `altacourses_signup_thanks` and `altacourses_enquiry_thanks`. Eligible non-empty module content replaces the default page content; without it the existing confirmation remains. Native Signup confirmation and Enquiry confirmation menu types provide browser titles, page classes and module assignments. Successful form redirects retain the selected course and matching menu context; confirmation pages still require the successful submission's session.
+
+**Update the component only**, through Live Update (Stable) or the ZIP below. Create published, Public confirmation menu items in a hidden menu (or convert existing URL items), without a fixed course ID. Assign Custom modules to the matching position/menu. Module chrome is neutral; modules can include their own heading and styling. Direct visits without a successful submission deliberately return404. [Setup and test details (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/component-2.0.1-confirmations.md).
+
 ## Compact Courses 2.0.1
 
 Read more/Läs mer now always opens the selected course's component information page, including id/coid. The location name keeps its location-article link. Joomla routing applies the site's information-page menu/SEF setup; no domain is hardcoded. Counts, prices, filters, settings and the bottom listing button are unchanged.
@@ -22,7 +28,7 @@ Read more/Läs mer now always opens the selected course's component information 
 
 | Package | Current stable download |
 | --- | --- |
-| Component | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.0.zip) |
+| Component | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.1.zip) |
 | Compact Courses | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.1.zip) |
 | Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
 | Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
