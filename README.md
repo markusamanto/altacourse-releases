@@ -2,6 +2,12 @@
 
 The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
 
+## Component 2.0.2 — editable email templates
+
+Signup/enquiry notifications now use published templates1/2/9/10, with exact course-type selection then global fallback, template sender/subject/body, snapshot placeholder expansion and secure supplier receipt links. Monthly CSV emails now use global Type7. Existing Type3/5 connections are verified. Manual read-receipt reminders use Type8; a lone matching Type12 converts without losing content, while existing Type8 records are preserved.
+
+**Update the component only. Review/add the required published templates before testing delivery, especially on Advenire.** Missing/invalid notification templates hold email without discarding the signup/enquiry; private previews provide diagnostics and explicit repair. Existing queued/sent payloads are not regenerated or automatically resent, and sandbox/production approval protections remain. Schema2.0.29 adds nullable sender/template snapshots. [Full setup, placeholders and tests (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/component-2.0.2-mailtemplates.md).
+
 ## Component 2.0.1 — confirmation pages
 
 Signup and enquiry thank-you pages can now use Joomla modules in `altacourses_signup_thanks` and `altacourses_enquiry_thanks`. Eligible non-empty module content replaces the default page content; without it the existing confirmation remains. Native Signup confirmation and Enquiry confirmation menu types provide browser titles, page classes and module assignments. Successful form redirects retain the selected course and matching menu context; confirmation pages still require the successful submission's session.
@@ -28,7 +34,7 @@ Read more/Läs mer now always opens the selected course's component information 
 
 | Package | Current stable download |
 | --- | --- |
-| Component | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.1.zip) |
+| Component | [2.0.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.2.zip) |
 | Compact Courses | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.1.zip) |
 | Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
 | Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
