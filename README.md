@@ -2,6 +2,12 @@
 
 The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
 
+## Component 2.0.3 — supplier email heading
+
+New supplier signup/enquiry emails omit the generated request-ID heading (e.g. Anmälan #9425). Template introduction, localized receipt instructions, secure link and submitted details remain. Existing queued/sent payloads and delivery protections are unchanged. Message language remains a separate component option; select English for English generated labels on ugl.biz.
+
+**Update the component only.** No module/plugin/schema change. Native preservation431, notification91 and stable discovery/checksum9 checks passed locally. [Details (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/component-2.0.3-supplier-heading.md).
+
 ## Component 2.0.2 — editable email templates
 
 Signup/enquiry notifications now use published templates1/2/9/10, with exact course-type selection then global fallback, template sender/subject/body, snapshot placeholder expansion and secure supplier receipt links. Monthly CSV emails now use global Type7. Existing Type3/5 connections are verified. Manual read-receipt reminders use Type8; a lone matching Type12 converts without losing content, while existing Type8 records are preserved.
@@ -34,7 +40,7 @@ Read more/Läs mer now always opens the selected course's component information 
 
 | Package | Current stable download |
 | --- | --- |
-| Component | [2.0.2](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.2.zip) |
+| Component | [2.0.3](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.3.zip) |
 | Compact Courses | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.1.zip) |
 | Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
 | Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
