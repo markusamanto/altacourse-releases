@@ -2,6 +2,14 @@
 
 The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
 
+## Component 2.0.4 — rebooking and incoming-business statistics
+
+Attendance forms accept Did not participate/Deltog inte plus a destination as a normal rebooking, just like Unreported/Ej avstämt. Destination attendance remains unreported. Participated plus a destination gives a clear conflict message. Existing ownership, version/duplicate/transaction protections remain; no automatic emails or availability changes.
+
+Dashboard signups/enquiries count each explicitly linked rebooking chain once by original date and original course type, excluding chains whose final request is cancelled. Recent/yearly counts, averages and forecasts use the same rule; separate genuine submissions still count separately. Historical figures may change. Missing legacy lineage is not guessed.
+
+**Update the component only.** No schema/options/module/plugin change. Native preservation431, participation HTTP/concurrency81, chain statistics24, statistics regression73, legacy participation/commission47 and stable discovery/checksum9 checks passed locally. A synthetic10,000-request/1,000-move fixture passed5 checks. [Setup and details (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/component-2.0.4-rebooking-statistics.md).
+
 ## Component 2.0.3 — supplier email heading
 
 New supplier signup/enquiry emails omit the generated request-ID heading (e.g. Anmälan #9425). Template introduction, localized receipt instructions, secure link and submitted details remain. Existing queued/sent payloads and delivery protections are unchanged. Message language remains a separate component option; select English for English generated labels on ugl.biz.
@@ -40,7 +48,7 @@ Read more/Läs mer now always opens the selected course's component information 
 
 | Package | Current stable download |
 | --- | --- |
-| Component | [2.0.3](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.3.zip) |
+| Component | [2.0.4](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.4.zip) |
 | Compact Courses | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.1.zip) |
 | Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
 | Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
