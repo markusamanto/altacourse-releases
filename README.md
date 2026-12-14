@@ -2,6 +2,12 @@
 
 The first stable component/module release follows successful live deployment reported by the owner on advenire.se, ugl.biz and uglkurser.se. Back up files/database; update the component first, then the five modules and Scheduled Tasks plugin. Do not uninstall. All seven update feeds now advertise stable releases. After updating, production minimum extension stability can be set to Stable. Joomla6.2/PHP8.4 remain required; business schema stays2.0.28.
 
+## Component 2.0.5 — Contacts lists people
+
+Contacts now shows one row per client ID using the latest signup, enquiry or rebooking permitted to the current account. Supplier access is applied before selection; filters apply to the selected latest item. Rebooking has its own label/filter. Latest-contact dates, people totals and pagination reflect the new list. View still opens the same client details and full permitted history. Separate records sharing an email are not merged; no business history, statistics or sending behavior is changed.
+
+**Update the component only.** No schema/options/module/plugin change. Native preservation431, person-list/model/HTTP/detail55, client-edit87 and stable discovery/checksum9 checks passed locally. A synthetic1,000-client/10,000-request load fixture passed25 checks. [Setup and details (repository access required)](https://github.com/markusamanto/altacourse/blob/language-edits/docs/component-2.0.5-contacts.md).
+
 ## Component 2.0.4 — rebooking and incoming-business statistics
 
 Attendance forms accept Did not participate/Deltog inte plus a destination as a normal rebooking, just like Unreported/Ej avstämt. Destination attendance remains unreported. Participated plus a destination gives a clear conflict message. Existing ownership, version/duplicate/transaction protections remain; no automatic emails or availability changes.
@@ -48,7 +54,7 @@ Read more/Läs mer now always opens the selected course's component information 
 
 | Package | Current stable download |
 | --- | --- |
-| Component | [2.0.4](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.4.zip) |
+| Component | [2.0.5](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/com_altacourses-2.0.5.zip) |
 | Compact Courses | [2.0.1](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacourses-2.0.1.zip) |
 | Related Courses | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altarelatedcourses-2.0.0.zip) |
 | Course Details | [2.0.0](https://raw.githubusercontent.com/markusamanto/altacourse-releases/main/packages/mod_altacoursedetails-2.0.0.zip) |
